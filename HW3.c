@@ -66,7 +66,7 @@ void copyArr(short **twoDArrA, short **twoDArrB, int r, int c) {
 }
 
 int main(int argc, char* argv[]){
-    srand(42);
+    //srand(42);
     int rank,size, boardSize, maxGen, local_Row_Ct, local_Col_Ct, localChgCt;
     short **local_Cur, **local_Old, **cur, **old;
     bool done = false;
