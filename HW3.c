@@ -360,7 +360,7 @@ int main(int argc, char* argv[]){
     double maxtime=0.0;
     MPI_Reduce(&mytime, &maxtime, 1, MPI_DOUBLE, MPI_MAX, 0, MPI_COMM_WORLD);
     if(rank==0){
-        printf("MAX TIME IS: %lf", maxtime);
+        printf("MAX TIME FOR %d processes IS: %lf",size, maxtime);
     }
     free(local_Cur);
     free(local_Old);
